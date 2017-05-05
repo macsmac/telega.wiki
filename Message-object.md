@@ -2,8 +2,8 @@ Message object contains all basic Telegram properties and has following methods:
 
 * **send**(**string** text) - Send message to current chat
 * **lines**() - You can provide many arguments or an array as a first argument
-* **inline**(**string** text, **array** data[, **bool** many], **function** handler) - Create inline query
-* **answer**(**function** handler) - Wait for user to write something
+* [[inline|Inline-queries]](**string** text, **array** data[, **bool** many], **function** handler) - Create inline query
+* [[answer|Answers]](**function** handler) - Wait for user to write something
 
 And this properties:
 * **args** - Arguments of command
