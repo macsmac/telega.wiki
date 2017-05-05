@@ -1,9 +1,9 @@
 Telega is a library for writing Telegram bots fast and easily. It combines:
 
-* Commands
-* Matching messages
-* Middlewares
-* Inline queries and answers
+* [[Commands|Commands]]
+* [[Matching messages|Matches]]
+* [[Middlewares|Middlewares]]
+* [[Inline queries|Inline-queries]] and [[answers|Answers]]
 
 See [start guide](https://github.com/RedFoxCode/telega/wiki/Getting-started).
 
